@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SwiftShop E-commerce & Admin Platform",
+  "description": "A comprehensive mobile-responsive e-commerce application featuring a storefront for customers and a data-driven admin panel for business management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
